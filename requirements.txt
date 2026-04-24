@@ -1,0 +1,16 @@
+numpy>=1.26
+pandas>=2.1
+numba>=0.58
+joblib>=1.3
+dask[dataframe]>=2024.1
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.18
+jinja2>=3.1
+weasyprint>=60.0
+psutil>=5.9
+tqdm>=4.66
+openpyxl>=3.1
+pyarrow>=14.0
+pytest>=7.4
